@@ -41,4 +41,8 @@ En plus : saisies vérifiées (une lettre ou une mise invalide ne fait pas plant
 | `jouerPartie(solde)` | Joue une partie complète et renvoie le nouveau solde |
 | `main()` | Initialise `srand` une seule fois et gère « rejouer » |
 
+## Dépôts
+
+Le dépôt principal est sur [Forgejo](https://git.legaragenumerique.fr/enzo/rachidcasino) : c'est là qu'on pousse et que le prof est collaborateur. [GitHub](https://github.com/suntan6z/rachidcasino) n'est qu'un miroir mis à jour automatiquement, ne rien modifier directement dessus.
+
 > Ne jouez jamais aux jeux d'argent. Le seul jackpot, c'est votre code !
